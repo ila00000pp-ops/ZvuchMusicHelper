@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Тёмный графитовый фон -->
+    <path
+        android:fillColor="#1F2023"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
+
+    <!-- Символ V, переходящий в звуковую волну -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#D3B78F"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M25,34 L48,76 L70,34 L74,64 L80,45 L85,59 L91,50" />
+
+</vector>
