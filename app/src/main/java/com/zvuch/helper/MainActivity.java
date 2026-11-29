@@ -1,3 +1,5 @@
+
+
 package com.zvuch.helper;
 
 import android.app.Activity;
@@ -32,9 +34,7 @@ public class MainActivity extends Activity {
         layout.addView(title);
 
         TextView subtitle = new TextView(this);
-        subtitle.setText("Поиск музыки на DriveMusic
-Скопировать запрос и открыть DriveMusic
-https://ru.drivemusic.me/);
+        subtitle.setText("Поиск музыки на DriveMusic");
         subtitle.setTextSize(16);
         subtitle.setTextColor(0xFF555555);
         subtitle.setPadding(0, 8, 0, 32);
@@ -51,7 +51,7 @@ https://ru.drivemusic.me/);
         layout.addView(track);
 
         Button search = new Button(this);
-        search.setText("Скопировать запрос и открыть ZVUCH");
+        search.setText("Скопировать запрос и открыть DriveMusic");
         layout.addView(search);
 
         TextView info = new TextView(this);
@@ -72,12 +72,12 @@ https://ru.drivemusic.me/);
 
             ClipboardManager clipboard =
                     (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
-            clipboard.setPrimaryClip(ClipData.newPlainText("Поиск ZVUCH", query));
+            clipboard.setPrimaryClip(ClipData.newPlainText("Поиск DriveMusic", query));
 
             Toast.makeText(this, "Запрос скопирован", Toast.LENGTH_SHORT).show();
 
             Intent intent = new Intent(Intent.ACTION_VIEW,
-                    Uri.parse("https://zvuch.re/"));
+                    Uri.parse("https://ru.drivemusic.me/"));
             startActivity(intent);
         });
 
