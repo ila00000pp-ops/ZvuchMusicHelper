@@ -32,7 +32,9 @@ public class MainActivity extends Activity {
         layout.addView(title);
 
         TextView subtitle = new TextView(this);
-        subtitle.setText("Поиск музыки на ZVUCH");
+        subtitle.setText("Поиск музыки на DriveMusic
+Скопировать запрос и открыть DriveMusic
+https://ru.drivemusic.me/);
         subtitle.setTextSize(16);
         subtitle.setTextColor(0xFF555555);
         subtitle.setPadding(0, 8, 0, 32);
